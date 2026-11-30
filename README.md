@@ -4,7 +4,7 @@ Admin panel and self-service portal for an NFC-based attendance and access syste
 
 ## Live site
 
-https://d1234abcd.cloudfront.net
+https://d20em3kkh01r05.cloudfront.net/
 
 ## Tech stack
 

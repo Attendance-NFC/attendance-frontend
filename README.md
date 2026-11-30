@@ -2,6 +2,10 @@
 
 Admin panel and self-service portal for an NFC-based attendance and access system.
 
+## Live site
+
+https://d1234abcd.cloudfront.net
+
 ## Tech stack
 
 - **React** with **TypeScript**, built using **Vite**
